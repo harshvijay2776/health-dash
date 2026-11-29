@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:55:50.349Z",
+  "updatedAt": "2026-11-29T18:38:16.554Z",
   "summary": {
     "total": 3,
     "up": 1,
@@ -14,9 +14,9 @@
       "enabled": true,
       "status": "down",
       "code": 4,
-      "responseMs": 97,
-      "lastCheck": "2026-11-29T09:50:56.000Z",
-      "nextCheck": "2026-11-29T10:00:00.000Z"
+      "responseMs": 103,
+      "lastCheck": "2026-11-29T18:31:07.000Z",
+      "nextCheck": "2026-11-29T18:40:00.000Z"
     },
     {
       "id": "7792759",
@@ -25,9 +25,9 @@
       "enabled": true,
       "status": "up",
       "code": 1,
-      "responseMs": 100,
-      "lastCheck": "2026-11-29T09:50:35.000Z",
-      "nextCheck": "2026-11-29T10:00:00.000Z"
+      "responseMs": 113,
+      "lastCheck": "2026-11-29T18:30:45.000Z",
+      "nextCheck": "2026-11-29T18:40:00.000Z"
     },
     {
       "id": "7582160",
@@ -36,9 +36,9 @@
       "enabled": true,
       "status": "down",
       "code": 4,
-      "responseMs": 227,
-      "lastCheck": "2026-11-29T09:50:56.000Z",
-      "nextCheck": "2026-11-29T10:00:00.000Z"
+      "responseMs": 220,
+      "lastCheck": "2026-11-29T18:31:07.000Z",
+      "nextCheck": "2026-11-29T18:40:00.000Z"
     }
   ]
 }
