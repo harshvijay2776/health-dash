@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T09:16:22.621Z",
+  "updatedAt": "2026-11-30T22:43:37.781Z",
   "summary": {
     "total": 3,
-    "up": 1,
-    "down": 2,
+    "up": 0,
+    "down": 3,
     "unknown": 0
   },
   "monitors": [
@@ -14,20 +14,20 @@
       "enabled": true,
       "status": "down",
       "code": 4,
-      "responseMs": 106,
-      "lastCheck": "2026-11-30T09:10:58.000Z",
-      "nextCheck": "2026-11-30T09:20:00.000Z"
+      "responseMs": 42,
+      "lastCheck": "2026-11-30T22:41:00.000Z",
+      "nextCheck": "2026-11-30T22:50:00.000Z"
     },
     {
       "id": "7792759",
       "name": "Home App",
       "url": "https://home-3ss1.onrender.com/api/health",
       "enabled": true,
-      "status": "up",
-      "code": 1,
-      "responseMs": 109,
-      "lastCheck": "2026-11-30T09:10:36.000Z",
-      "nextCheck": "2026-11-30T09:20:00.000Z"
+      "status": "down",
+      "code": 4,
+      "responseMs": 53,
+      "lastCheck": "2026-11-30T22:40:36.000Z",
+      "nextCheck": "2026-11-30T22:50:00.000Z"
     },
     {
       "id": "7582160",
@@ -36,9 +36,9 @@
       "enabled": true,
       "status": "down",
       "code": 4,
-      "responseMs": 228,
-      "lastCheck": "2026-11-30T09:10:58.000Z",
-      "nextCheck": "2026-11-30T09:20:00.000Z"
+      "responseMs": 205,
+      "lastCheck": "2026-11-30T22:41:00.000Z",
+      "nextCheck": "2026-11-30T22:50:00.000Z"
     }
   ]
 }
